@@ -1,9 +1,20 @@
 ## Wireframes
 
-Draft [wireframes](https://excalidraw.com/#json=qgC46X2lvocHqpWROZ6l2,IJ_9rFi2sk7BFJ8Om_pfNg) for the catalogue and model pages. These have taken longer than expected and require further work.
+This page documents the UI planning for the Lighthouse project:
 
-I am currently unsure what features are required by the end of this hackathon. It may be worth enumerating some core features and discussing the prioritisation of these with the stakeholder.
+### Home Page
 
-I will continue work on the wireframes tomorrow (16.07.2024)
+![home-page-wireframe](https://github.com/user-attachments/assets/c4247881-7c43-4590-8492-1dc95f509f99)
 
-Ben Turner
+
+### Catalogue Page
+
+![catalogue-page-wireframe](https://github.com/user-attachments/assets/e0d4f775-6de8-446f-8c49-882815c11f26))
+
+### Detail Page
+
+![detail-page-wireframe](https://github.com/user-attachments/assets/9204a350-29e9-4dce-b024-60443645091d)
+
+### Compare Page
+
+![compare-page-wireframe](https://github.com/user-attachments/assets/59ce2e7d-c29e-419a-a24f-7bbbac3d4daf)
